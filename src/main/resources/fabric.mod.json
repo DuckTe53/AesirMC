@@ -1,20 +1,21 @@
 {
-  "schemaVersion": 1,
-  "id": "aesirdonate",
-  "version": "1.0.0",
-  "name": "Aesir Donate Animasyon",
-  "description": "Bağış geldiğinde ekranda animasyon ve ses gösterir.",
-  "authors": [],
-  "environment": "client",
-  "entrypoints": {
-    "client": [
-      "com.aesirdonate.AesirDonateClient"
-    ]
-  },
-  "depends": {
-    "fabricloader": ">=0.16.0",
-    "minecraft": "1.21.11",
-    "java": ">=21",
-    "fabric-api": "*"
-  }
+	"schemaVersion": 1,
+	"id": "aesirdonate",
+	"version": "${version}",
+	"name": "Aesir Donate Animasyon",
+	"description": "Bağış geldiğinde ekranda animasyon ve ses gösterir.",
+	"authors": [],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.aesirdonate.AesirDonateClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
 }
